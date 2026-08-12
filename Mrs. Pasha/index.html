@@ -1,0 +1,40 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Sign In</title>
+    <!-- <link rel="stylesheet" href="styles.css" /> -->
+</head>
+<body>
+    <div class="container">
+        <h1>Sign In</h1>
+        <p>Please input your data.</p>
+        <form id="signInForm" novalidate>
+            <div class="form-group">
+                <label for="name">Name</label>
+                <input type="text" id="name" name="name" placeholder="Your full name" required />
+            </div>
+            <div class="form-group">
+                <label for="email">Email</label>
+                <input type="email" id="email" name="email" placeholder="you@example.com" required />
+            </div>
+            <div class="form-group">
+                <label for="phone">Phone</label>
+                <div class="phone-row">
+                    <select id="countryCode" name="countryCode" required></select>
+                    <input type="tel" id="phone" name="phone" placeholder="123-456-7890" pattern="[0-9\-\s]+" required />
+                </div>
+            </div>
+            <div class="form-group">
+                <label for="dob">Date of Birth</label>
+                <input type="date" id="dob" name="dob" required />
+            </div>
+            <button type="submit" class="button">Sign In</button>
+        </form>
+        <div id="message" class="message"></div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
